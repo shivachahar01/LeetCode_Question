@@ -31,6 +31,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/shivachahar01/LeetCode_Question/tree/master/1004-max-consecutive-ones-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shivachahar01/LeetCode_Question/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivachahar01/LeetCode_Question/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/shivachahar01/LeetCode_Question/tree/master/1357-apply-discount-every-n-orders) |
 | [1470-shuffle-the-array](https://github.com/shivachahar01/LeetCode_Question/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/shivachahar01/LeetCode_Question/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/shivachahar01/LeetCode_Question/tree/master/1512-number-of-good-pairs) |
@@ -101,6 +102,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/shivachahar01/LeetCode_Question/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shivachahar01/LeetCode_Question/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0930-binary-subarrays-with-sum](https://github.com/shivachahar01/LeetCode_Question/tree/master/0930-binary-subarrays-with-sum) |
+| [1357-apply-discount-every-n-orders](https://github.com/shivachahar01/LeetCode_Question/tree/master/1357-apply-discount-every-n-orders) |
 | [1512-number-of-good-pairs](https://github.com/shivachahar01/LeetCode_Question/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
@@ -283,6 +285,7 @@
 | ------- |
 | [0707-design-linked-list](https://github.com/shivachahar01/LeetCode_Question/tree/master/0707-design-linked-list) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivachahar01/LeetCode_Question/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/shivachahar01/LeetCode_Question/tree/master/1357-apply-discount-every-n-orders) |
 ## Stack
 |  |
 | ------- |
