@@ -135,6 +135,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shivachahar01/LeetCode_Question/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0504-base-7](https://github.com/shivachahar01/LeetCode_Question/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/shivachahar01/LeetCode_Question/tree/master/0509-fibonacci-number) |
+| [1201-ugly-number-iii](https://github.com/shivachahar01/LeetCode_Question/tree/master/1201-ugly-number-iii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/shivachahar01/LeetCode_Question/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shivachahar01/LeetCode_Question/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivachahar01/LeetCode_Question/tree/master/1352-product-of-the-last-k-numbers) |
@@ -189,6 +190,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/shivachahar01/LeetCode_Question/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shivachahar01/LeetCode_Question/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1004-max-consecutive-ones-iii](https://github.com/shivachahar01/LeetCode_Question/tree/master/1004-max-consecutive-ones-iii) |
+| [1201-ugly-number-iii](https://github.com/shivachahar01/LeetCode_Question/tree/master/1201-ugly-number-iii) |
 ## Greedy
 |  |
 | ------- |
@@ -305,5 +307,26 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/shivachahar01/LeetCode_Question/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shivachahar01/LeetCode_Question/tree/master/3411-maximum-subarray-with-equal-products) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivachahar01/LeetCode_Question/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivachahar01/LeetCode_Question/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivachahar01/LeetCode_Question/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivachahar01/LeetCode_Question/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivachahar01/LeetCode_Question/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
