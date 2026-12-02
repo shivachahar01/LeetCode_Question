@@ -9,6 +9,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shivachahar01/LeetCode_Question/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shivachahar01/LeetCode_Question/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/shivachahar01/LeetCode_Question/tree/master/0035-search-insert-position) |
+| [0046-permutations](https://github.com/shivachahar01/LeetCode_Question/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/shivachahar01/LeetCode_Question/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/shivachahar01/LeetCode_Question/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/shivachahar01/LeetCode_Question/tree/master/0075-sort-colors) |
@@ -329,4 +330,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/shivachahar01/LeetCode_Question/tree/master/1201-ugly-number-iii) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/shivachahar01/LeetCode_Question/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
