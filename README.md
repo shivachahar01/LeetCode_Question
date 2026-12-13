@@ -28,6 +28,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shivachahar01/LeetCode_Question/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/shivachahar01/LeetCode_Question/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/shivachahar01/LeetCode_Question/tree/master/0485-max-consecutive-ones) |
+| [0739-daily-temperatures](https://github.com/shivachahar01/LeetCode_Question/tree/master/0739-daily-temperatures) |
 | [0930-binary-subarrays-with-sum](https://github.com/shivachahar01/LeetCode_Question/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/shivachahar01/LeetCode_Question/tree/master/1004-max-consecutive-ones-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shivachahar01/LeetCode_Question/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -292,6 +293,7 @@
 ## Stack
 |  |
 | ------- |
+| [0739-daily-temperatures](https://github.com/shivachahar01/LeetCode_Question/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/shivachahar01/LeetCode_Question/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivachahar01/LeetCode_Question/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/shivachahar01/LeetCode_Question/tree/master/1544-make-the-string-great) |
@@ -334,4 +336,8 @@
 |  |
 | ------- |
 | [0046-permutations](https://github.com/shivachahar01/LeetCode_Question/tree/master/0046-permutations) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/shivachahar01/LeetCode_Question/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
